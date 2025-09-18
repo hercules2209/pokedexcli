@@ -1,0 +1,25 @@
+*.log
+# Binaries
+pokedexcli
+*.exe
+*.out
+*.dll
+*.so
+
+# Test binary, coverage reports
+*.test
+*.coverprofile
+
+# Logs
+*.log
+
+# IDE/editor stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+

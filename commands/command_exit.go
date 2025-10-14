@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/hercules2209/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/config"
 )
 
 var ErrExit = errors.New("exit")

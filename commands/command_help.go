@@ -3,7 +3,7 @@ package commands
 import (
 	"fmt"
 
-	"github.com/hercules2209/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/config"
 )
 
 func commandHelp(cfg *config.Config) error {

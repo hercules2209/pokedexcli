@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hercules2209/pokedexcli/config"
-	"github.com/hercules2209/pokedexcli/internal/api"
+	"github.com/harshaditya-sharma/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/internal/api"
 )
 
 func captureOutput(f func()) string {

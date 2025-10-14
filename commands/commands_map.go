@@ -3,8 +3,8 @@ package commands
 import (
 	"fmt"
 
-	"github.com/hercules2209/pokedexcli/config"
-	"github.com/hercules2209/pokedexcli/internal/api"
+	"github.com/harshaditya-sharma/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/internal/api"
 )
 
 func commandMap(cfg *config.Config) error {

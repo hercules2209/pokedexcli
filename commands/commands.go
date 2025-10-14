@@ -1,7 +1,7 @@
 package commands
 
 import (
-	"github.com/hercules2209/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/config"
 )
 
 type cliCommand struct {

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/hercules2209/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/config"
 )
 
 func commandInspect(cfg *config.Config) error {

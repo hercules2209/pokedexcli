@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/hercules2209/pokedexcli/internal/pokecache"
+	"github.com/harshaditya-sharma/pokedexcli/internal/pokecache"
 )
 
 type Client struct {

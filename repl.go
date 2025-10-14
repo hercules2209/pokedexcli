@@ -6,8 +6,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/hercules2209/pokedexcli/commands"
-	"github.com/hercules2209/pokedexcli/config"
+	"github.com/harshaditya-sharma/pokedexcli/commands"
+	"github.com/harshaditya-sharma/pokedexcli/config"
 )
 
 func startRepl(cfg *config.Config) {

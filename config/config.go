@@ -1,6 +1,6 @@
 package config
 
-import "github.com/hercules2209/pokedexcli/internal/api"
+import "github.com/harshaditya-sharma/pokedexcli/internal/api"
 
 type Config struct {
 	PokeClient *api.Client

@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/hercules2209/pokedexcli/internal/api"
+	"github.com/harshaditya-sharma/pokedexcli/internal/api"
 )
 
 func TestNew(t *testing.T) {
